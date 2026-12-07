@@ -25,3 +25,11 @@ Choose a real project and explain the design goal, your specific contribution, a
 ## ARCH-06 — Medium: review a checker
 A checker compares outputs only when both expected and actual queues are nonempty and prints a final pass. Identify ways it can falsely pass and describe specific tests that expose each problem.
 **Grading points:** unmatched transactions, timeouts, resets, comparison failures, test completion and diagnostic counts.
+
+## ARCH-07 — Hard: numerical datapath verification
+Plan verification for a generic signed integer multiply-accumulate pipeline. Choose and state widths, rounding or truncation rules, latency, throughput, reset and overflow behavior. Design a reference model, directed corner cases, coverage and an approach for diagnosing mismatches.
+**Grading points:** independent numerical model, signedness and width, boundary values, pipeline timing, backpressure, reset, coverage and diagnostics.
+
+## ARCH-08 — Medium: regression triage script
+Write a script in a language of your choice that reads a text regression log from standard input, groups failures by test name and seed, and prints deterministic counts. Specify the log format, handle malformed lines and an empty log, and describe tests.
+**Grading points:** parsing contract, correctness, missing fields, reproducible output, complexity and tests.

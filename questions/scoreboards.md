@@ -33,3 +33,7 @@ Create a checker for tagged requests that may be retried, canceled, or completed
 ## SB-08 — Medium: debugging a hang
 The scoreboard uses blocking `get()` calls to fetch one expected and then one actual transaction. The test hangs after reset. Diagnose plausible causes and propose an implementation and a termination strategy.
 **Grading points:** independent arrival rates, reset flushing, shutdown coordination, unmatched accounting, no lost transactions or infinite waits.
+
+## SB-09 — Hard: tagged accumulation checker
+A pipelined unit accepts signed operands and a tag on each valid/ready input handshake. It accumulates products for each tag and emits a result when an accepted input has `last` set. Responses may be reordered across tags; no tag is reused until its result is accepted. Define operand and accumulator widths, overflow behavior, output handshake and reset semantics, then implement a checker and targeted tests.
+**Grading points:** explicit arithmetic contract, per-tag state and completion, handshake-only sampling, output matching, reset, overflow and end-of-test accounting.
