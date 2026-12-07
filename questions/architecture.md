@@ -1,6 +1,6 @@
 # Architecture, debugging, and interview practice
 
-All questions are original practice exercises.
+Questions are original practice exercises unless otherwise attributed.
 
 ## ARCH-01 — Medium: verification plan
 Given a FIFO with parameterized depth, asynchronous reset, independent read/write enables, and full/empty flags, propose a verification plan with a reference model, assertions, coverage, corner cases, and a signoff argument.
@@ -33,3 +33,13 @@ Plan verification for a generic signed integer multiply-accumulate pipeline. Cho
 ## ARCH-08 — Medium: regression triage script
 Write a script in a language of your choice that reads a text regression log from standard input, groups failures by test name and seed, and prints deterministic counts. Specify the log format, handle malformed lines and an empty log, and describe tests.
 **Grading points:** parsing contract, correctness, missing fields, reproducible output, complexity and tests.
+
+## ARCH-09 — Hard: hardware-only intermittent failure
+How would you investigate an intermittent timing or signal-integrity problem that occurs on hardware but not in simulation?
+**Grading points:** reproduction and observability, clocks and resets, voltage and temperature variation, measurement limitations, isolation of hardware versus RTL causes, and regression.
+**Source:** User-supplied question; public source not independently verified.
+
+## ARCH-10 — Medium: validating changes on a constrained device
+What tests would you run before trusting a firmware or RTL change on a resource-constrained device?
+**Grading points:** change impact and requirements, functional and negative tests, resource limits, timing and power, hardware integration, regression, and rollback criteria.
+**Source:** User-supplied question; public source not independently verified.
